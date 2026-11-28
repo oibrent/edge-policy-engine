@@ -4,10 +4,10 @@ A fail-closed API gateway request policy evaluator implemented in Java. Evaluate
 
 ## System Boundary & Attribution
 - **Implemented (`EdgePolicy.java`):** Per-IP lazy token-bucket rate limiter (`allowRateLimit`), segment-level authentication and fail-closed BOLA ownership verifier (`checkAuthAndBola`), positive-allowlist payload schema validator (`validateSchema`), and ordered evaluation pipeline (`evaluate`).
-- **Provided Coursework Scaffold:** Request simulation driver (`Main.java`), `Makefile`, and replay trace suites (`traces/`) provided as part of CSC 138 (Computer Networks) at CSU Sacramento.
+- **Provided Coursework Scaffold:** Request simulation driver (`Main.java`), `Makefile`, and replay trace suites (`test_tr/`) provided as part of CSC 138 (Computer Networks) at CSU Sacramento.
 
 ## Build & Run
 ```bash
 javac -Xlint:all Main.java EdgePolicy.java
-java Main traces/mixed.trace
+java Main test_tr/mixed.trace
 ```
